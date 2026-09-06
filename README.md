@@ -1,21 +1,44 @@
-# Mah Noor — Professional Portfolio
+# Mah Noor — Portfolio
 
-A responsive portfolio website for Mah Noor, focused on Computer Science, AI/ML, Generative AI, NLP, Data Analytics and software projects.
+A responsive personal portfolio website showcasing my work in Computer Science, AI/ML, Generative AI, NLP, Data Analytics and software development.
 
-## Included
-- Responsive single-page design
-- About, Skills, Experience, Projects, Leadership, Certifications and Contact sections
-- Featured FinWise AI and MediGuide AI projects
-- SnapVerse and QuizWiz Flutter projects
-- Machine learning, C++ and SQL/data analytics projects
-- Millennium Fellowship '26 highlight
-- GitHub and LinkedIn links
-- Scroll progress bar, mobile navigation and reveal animations
+🔗 **Live site:** https://mah-noor-7.github.io/Portfolio/
+
+## Sections
+
+- **About** — background and career direction
+- **Skills** — programming, AI/ML, and data tools
+- **Experience** — internships, ambassadorships and current roles
+- **Projects** — including FinWise AI and MediGuide AI (Generative AI), SnapVerse and QuizWiz (Flutter), plus machine learning, C++ and SQL/data analytics work
+- **Leadership** — Millennium Fellowship '26, Campus Open Source Initiative (COSI), and community roles
+- **Certifications**
+- **Contact** — LinkedIn and GitHub
+
+## Features
+
+- Fully responsive, single-page layout
+- Scroll progress bar
+- Mobile navigation menu
+- Scroll-reveal animations
+- Active section highlighting in the navbar
+
+## Built with
+
+- HTML5
+- CSS3
+- JavaScript (vanilla)
 
 ## Run locally
-Open `index.html` with VS Code Live Server, or double-click the file in a browser.
+
+Open `index.html` with VS Code Live Server, or double-click the file to open it directly in a browser.
 
 ## Before publishing
-1. Add your email address to the contact section if you want an Email button.
-2. Add project GitHub/demo links where available.
-3. Replace/add certificate links if you want visitors to verify certificates.
+
+- [ ] Add an email address to the contact section for an Email button
+- [ ] Add GitHub/demo links for projects that don't have one yet
+- [ ] Add certificate links if you'd like visitors to verify them
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/mah-noor-874226388/)
+- [GitHub](https://github.com/Mah-Noor-7)
