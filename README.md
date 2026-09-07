@@ -2,8 +2,7 @@
 
 A responsive personal portfolio website showcasing my work in Computer Science, AI/ML, Generative AI, NLP, Data Analytics and software development.
 
-🔗 **Live site:** https://mah-noor-7.github.io/Portfolio/
-
+🔗 **Live site:** https://mah-noor-7.github.io/
 ## Sections
 
 - **About** — background and career direction
